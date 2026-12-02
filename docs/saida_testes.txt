@@ -1,0 +1,20 @@
+=== Testes - Sistema de Biblioteca (core) ===
+[OK]    RF01 livro cadastrado e disponivel
+[OK]    RF02 usuario cadastrado com perfil ALUNO
+[OK]    RF01 titulo vazio e rejeitado (Titulo e obrigatorio)
+[OK]    RF02 tipo de usuario invalido e rejeitado (Tipo de usuario invalido: X)
+[OK]    RF03 prazo do aluno = 7 dias
+[OK]    RF03 livro fica indisponivel
+[OK]    RF04 devolucao no prazo sem multa
+[OK]    RF04 livro volta a ficar disponivel
+[OK]    RN aluno: 5 dias de atraso = R$ 5,00
+[OK]    RN aluno: multa limitada ao teto de R$ 20,00
+[OK]    RF03 prazo do professor = 15 dias
+[OK]    RN professor: 10 dias de atraso = R$ 5,00
+[OK]    RN aluno nao pode ter mais de 3 emprestimos abertos (Limite de emprestimos atingido)
+[OK]    RN livro emprestado nao pode ser emprestado de novo (Livro indisponivel)
+[OK]    RF04 devolver livro sem emprestimo aberto falha (Emprestimo nao encontrado para o livro 1)
+[OK]    RF03 livro inexistente e rejeitado (Livro nao existe: 99)
+[OK]    RF03 usuario inexistente e rejeitado (Usuario nao existe: 99)
+-----------------------------------------------
+Resultado: 17 OK, 0 falha(s)
